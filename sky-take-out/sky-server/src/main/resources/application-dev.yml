@@ -13,8 +13,8 @@ sky:
     password:
     database: 1
   wechat:
-    appid: wx70e2791a8985cb1f
-    secret: 35746585cfb08d76dcc8229f875722c6
+    appid: 
+    secret: 
     # 下面的是微信支付所需要的参数，没注册用不了
     mchid :
     mchSerialNo:
@@ -30,10 +30,10 @@ sky:
 
   alioss:
 #    endpoint: oss-cn-hangzhou.aliyuncs.com
-#    access-key-id: LTAI5tPeFLzsPPT8gG3LPW64
-#    access-key-secret: U6k1brOZ8gaOIXv3nXbulGTUzy6Pd7
-#    bucket-name: sky-take-out
+#    access-key-id: 
+#    access-key-secret: 
+#    bucket-name: 
     endpoint: oss-cn-shenzhen.aliyuncs.com
-    access-key-id: LTAI5tHzX4fMjySKcCoCvYci
-    access-key-secret: vPKhVa4Kux8jUP6fU4614CQ3FW0wiC
-    bucket-name: cangqiongwaimaipbj
+    access-key-id: 
+    access-key-secret: 
+    bucket-name: 
